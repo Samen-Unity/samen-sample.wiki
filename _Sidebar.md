@@ -7,4 +7,4 @@
 # ⚒️ Tools
 
 - [👇Ping tool](https://github.com/Samen-Unity/samen-sample/wiki/Ping-tool)
-- [🗣️Chat and Commands](https://github.com/Samen-Unity/samen-sample/wiki/Chat-&-Commands)
+- [🗣️Chat & Commands](https://github.com/Samen-Unity/samen-sample/wiki/Chat-&-Commands)
