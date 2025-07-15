@@ -1,3 +1,3 @@
 # Welcome
-## [Setup](https://github.com/Samen-Unity/samen-sample/wiki/Setup---Installation)  
-## [Joining Sessions](https://github.com/Samen-Unity/samen-sample/wiki/Joining-Sessions)
+**[Setup](https://github.com/Samen-Unity/samen-sample/wiki/Setup---Installation)**  
+**[Joining Sessions](https://github.com/Samen-Unity/samen-sample/wiki/Joining-Sessions)**
