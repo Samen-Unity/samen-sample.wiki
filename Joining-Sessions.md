@@ -1,3 +1,6 @@
+### Important Notice for GIT users!
+Before joining a session, make sure you and your team-mates are on the same commit! Joining a session while you are on a different commit could break things.  
+
 # Joining a session
 If a scene already has a session:  
 Right-Click a scene and click 'Join Session'  
