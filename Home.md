@@ -12,3 +12,11 @@ Check out the side bar to navigate
   
 Looking for the **host** wiki instead? Check:  
 https://github.com/Samen-Unity/samen-host/wiki
+
+
+# Quick Troubleshooting
+
+- Make sure your firewall allows connections on the server port.
+- If working remotely, ensure the host IP is accessible externally.
+- Make sure you are using the same Unity version (Just to be sure)
+- You are on the same git branch (and have no current changes)
