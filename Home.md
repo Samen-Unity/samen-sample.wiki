@@ -19,4 +19,4 @@ https://github.com/Samen-Unity/samen-host/wiki
 - Make sure your firewall allows connections on the server port.
 - If working remotely, ensure the host IP is accessible externally.
 - Make sure you are using the same Unity version (Just to be sure)  
-**- You are on the same git branch (and have no current changes)**
+- **You are on the same git branch (and have no current changes)**
