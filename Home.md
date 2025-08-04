@@ -20,3 +20,6 @@ https://github.com/Samen-Unity/samen-host/wiki
 - If working remotely, ensure the host IP is accessible externally.
 - Make sure you are using the same Unity version (Just to be sure)  
 - **You are on the same git branch (and have no current changes)**
+
+
+Are you part of a studio? Get in contact! Lets discuss!
